@@ -1,0 +1,56 @@
+# -- Python --------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# -- Virtual environments ------------------------------------------------------
+venv/
+.venv/
+env/
+ENV/
+
+# -- Database files ------------------------------------------------------------
+# The SQLite database is generated at runtime from imported CSVs.
+# Commit the data/ directory structure but not the database itself.
+data/*.db
+data/*.db-shm
+data/*.db-wal
+
+# -- Uploaded / working datasets -----------------------------------------------
+# Large CSV datasets should not be committed to source control.
+data/*.csv
+data/*.xlsx
+data/*.xls
+*.csv
+
+# -- Streamlit cache & secrets -------------------------------------------------
+.streamlit/secrets.toml
+.streamlit/cache/
+
+# -- OS / editor artefacts -----------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# -- Jupyter (if ever used for exploration) -----------------------------------
+.ipynb_checkpoints/
+*.ipynb
+
+# -- Logs & temporary files ---------------------------------------------------
+*.log
+*.tmp
+*.bak
+
+# -- SQLiteStudio project files -----------------------------------------------
+data/*.sqbpro
