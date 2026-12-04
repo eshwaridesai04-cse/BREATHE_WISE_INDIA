@@ -1,5 +1,5 @@
 """
-Pollution Detective — AirVision India
+Pollution Detective — AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
 Signature feature: Statistical anomaly detection without ML.
 """
 import streamlit as st
@@ -9,7 +9,7 @@ import plotly.graph_objects as go
 from utils.data_loader import get_session_data, available_pollutants
 from utils.analytics import detect_spikes, spike_summary_stats, spike_context
 
-st.set_page_config(page_title="Pollution Detective | AirVision India", layout="wide")
+st.set_page_config(page_title="Pollution Detective | AirVision India – AI-Assisted Smart Air Quality Intelligence Platform", layout="wide")
 
 st.markdown("""
 <style>
@@ -24,7 +24,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown("# 🔍 Pollution Detective")
-st.markdown("Detect unusual pollution spikes using statistical anomaly detection — no machine learning required.")
+st.markdown("Detect unusual pollution spikes using statistical anomaly detection — *Smart Pollution Intelligence*, no machine learning required.")
 
 df = get_session_data()
 if df is None:

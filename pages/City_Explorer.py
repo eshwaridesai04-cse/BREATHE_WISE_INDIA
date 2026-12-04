@@ -1,5 +1,5 @@
 """
-City Explorer — AirVision India
+City Explorer — AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
 """
 import streamlit as st
 import pandas as pd
@@ -10,7 +10,7 @@ from utils.analytics import (
     city_pollutant_profile, city_aqi_trend, city_monthly_pattern, aqi_category_distribution
 )
 
-st.set_page_config(page_title="City Explorer | AirVision India", layout="wide")
+st.set_page_config(page_title="City Explorer | AirVision India – AI-Assisted Smart Air Quality Intelligence Platform", layout="wide")
 
 st.markdown("""
 <style>
@@ -24,7 +24,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown("# 🏙️ City Explorer")
-st.markdown("Deep-dive into individual city air quality profiles and compare multiple cities.")
+st.markdown("Deep-dive into individual city air quality profiles and compare multiple cities. — *AI-Assisted Insights*")
 
 df = get_session_data()
 if df is None:

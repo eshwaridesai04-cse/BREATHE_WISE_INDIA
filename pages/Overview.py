@@ -1,5 +1,5 @@
 """
-Overview Dashboard — AirVision India
+Overview Dashboard — AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
 """
 import streamlit as st
 import pandas as pd
@@ -10,7 +10,7 @@ from utils.analytics import (
     city_aqi_ranking, aqi_category_distribution, monthly_overall_trend, yearly_overall_trend
 )
 
-st.set_page_config(page_title="Overview Dashboard | AirVision India", layout="wide")
+st.set_page_config(page_title="Overview Dashboard | AirVision India – AI-Assisted Smart Air Quality Intelligence Platform", layout="wide")
 
 st.markdown("""
 <style>
@@ -24,7 +24,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown("# 📊 Overview Dashboard")
-st.markdown("High-level air quality summary across all cities and time periods.")
+st.markdown("High-level air quality summary across all cities and time periods. — *Data-Driven Environmental Intelligence*")
 
 df = get_session_data()
 if df is None:

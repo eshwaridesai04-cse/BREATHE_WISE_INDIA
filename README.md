@@ -1,9 +1,13 @@
-# 🌬️ AirVision India
+# 🌬️ AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
 
-**Air Quality Analysis and Pollution Intelligence Platform**
+**Intelligent Air Quality Monitoring, Statistical Analysis and Pollution Insights for a Smarter, Cleaner Future.**
+
+> *Developed with IBM Bob AI · Powered by Statistical Analysis*
 
 A statistical data analytics dashboard for Indian city air quality, built with Streamlit and SQLite.
 All analysis is purely statistical — no machine learning.
+
+> **AI-assisted development | Statistical analytics | SQLite database | Interactive dashboard**
 
 ---
 
@@ -11,7 +15,9 @@ All analysis is purely statistical — no machine learning.
 
 India's urban air quality crisis requires accessible, data-driven tools to understand pollution patterns.
 Raw air quality datasets are large and hard to interpret without proper analytical tooling.
-AirVision India transforms city-level daily AQI and pollutant readings into actionable insights.
+AirVision India was developed with the assistance of **IBM Bob AI**. The platform processes uploaded
+air-quality datasets, maintains historical records using **SQLite** and generates meaningful
+environmental insights using **statistical analysis**.
 
 ---
 
@@ -198,4 +204,12 @@ The official CPCB `city_day.csv` dataset is fully supported.
 
 ---
 
-*AirVision India v1.2 — IBM SkillsBuild Data Analytics Workshop*
+---
+
+## About
+
+AirVision India was developed with the assistance of **IBM Bob AI**. The platform processes uploaded air-quality datasets, maintains historical records using SQLite and generates meaningful environmental insights using statistical analysis.
+
+**Platform identity:** AI-Assisted Development | Statistical Analytics | SQLite Database | Interactive Dashboard
+
+*AirVision India v1.2 — IBM SkillsBuild Data Analytics Workshop · Developed with IBM Bob AI*

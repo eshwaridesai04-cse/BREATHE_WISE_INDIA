@@ -1,5 +1,5 @@
 """
-Data Quality — AirVision India
+Data Quality — AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
 Dataset health, missing values, and coverage analysis.
 """
 import streamlit as st
@@ -10,7 +10,7 @@ from utils.data_cleaning import (
     missing_value_report, pollutant_completeness, dataset_dimensions, date_coverage, city_coverage
 )
 
-st.set_page_config(page_title="Data Quality | AirVision India", layout="wide")
+st.set_page_config(page_title="Data Quality | AirVision India – AI-Assisted Smart Air Quality Intelligence Platform", layout="wide")
 
 st.markdown("""
 <style>
@@ -26,7 +26,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown("# 🔬 Data Quality")
-st.markdown("Comprehensive dataset health check: dimensions, missing values, coverage and limitations.")
+st.markdown("Comprehensive dataset health check: dimensions, missing values, coverage and limitations. — *Intelligent Data Processing*")
 
 df = get_session_data()
 if df is None:
