@@ -1,5 +1,5 @@
 """
-AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
+BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform
 Main entry point.
 """
 import streamlit as st
@@ -9,8 +9,8 @@ from utils.database import init_db, import_dataframe, db_status, db_exists_and_h
 
 # ── Page Configuration ────────────────────────────────────────────────────────
 st.set_page_config(
-    page_title="AirVision India – AI-Assisted Smart Air Quality Intelligence Platform",
-    page_icon="🌬️",
+    page_title="BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform",
+    page_icon="🫁",
     layout="wide",
     initial_sidebar_state="expanded",
 )
@@ -84,9 +84,9 @@ if "df" not in st.session_state and db_exists_and_has_data():
 
 # ── Sidebar ───────────────────────────────────────────────────────────────────
 with st.sidebar:
-    st.markdown("## 🌬️ AirVision India")
-    st.markdown("**AI-Assisted Smart Air Quality Intelligence Platform**")
-    st.markdown("<small style='color:#a8bbd4'>AI-Assisted Development · Intelligent Data Processing</small>", unsafe_allow_html=True)
+    st.markdown("## 🫁 BREATHE_WISE")
+    st.markdown("**AI-Powered Air Quality Analysis and Pollution Intelligence Platform**")
+    st.markdown("<small style='color:#a8bbd4'>AI-Powered Development · Intelligent Data Processing</small>", unsafe_allow_html=True)
     st.markdown("---")
     st.markdown("**Import Dataset**")
 
@@ -152,17 +152,17 @@ with st.sidebar:
     _dbs = db_status()
     if _dbs["exists"] and _dbs["total_records"] > 0:
         st.markdown("**🗄️ Database**")
-        st.markdown(f"💾 `AirVision.db`")
+        st.markdown(f"💾 `AirVision.db` (BREATHE_WISE)")
         st.markdown(f"📊 {_dbs['total_records']:,} records · {_dbs['cities']} cities")
     st.markdown("---")
-    st.markdown("<small style='color:#6b8db8'>Developed with IBM Bob AI<br>AI-assisted development | Statistical analytics | SQLite database | Interactive dashboard<br>AirVision India v1.0</small>", unsafe_allow_html=True)
+    st.markdown("<small style='color:#6b8db8'>Developed with IBM Bob AI<br>AI-powered development | Statistical analytics | SQLite database | Interactive dashboard<br>BREATHE_WISE v1.0</small>", unsafe_allow_html=True)
 
 
 # ── Home / Landing ────────────────────────────────────────────────────────────
 st.markdown("""
 <div class="main-header">
-  <h1>🌬️ AirVision India – AI-Assisted Smart Air Quality Intelligence Platform</h1>
-  <p>Intelligent Air Quality Monitoring, Statistical Analysis and Pollution Insights for a Smarter, Cleaner Future.</p>
+  <h1>🫁 BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform</h1>
+  <p>Intelligent Air Quality Analytics. Statistical Insights. A Cleaner Tomorrow.</p>
 </div>
 """, unsafe_allow_html=True)
 
@@ -208,7 +208,7 @@ else:
 
     # Auto-load notice
     if st.session_state.get("db_autoloaded"):
-        st.success("🗄️ Data automatically restored from AirVision.db — ready for Intelligent Historical Data Analysis.")
+        st.success("🗄️ Data automatically restored from AirVision.db — ready for BREATHE_WISE Intelligent Historical Data Analysis.")
 
     st.markdown('<div class="section-header">📊 Dataset at a Glance</div>', unsafe_allow_html=True)
     c1, c2, c3, c4 = st.columns(4)
@@ -236,4 +236,4 @@ else:
     st.caption(f"💾 Database file: `{_dbs['db_path']}`  |  Duplicate-safe: unique key = (City, Date)")
 
     st.markdown("**Use the sidebar navigation to explore the six analysis pages.**")
-    st.caption("🤖 AI-Assisted Development · 📊 Data-Driven Environmental Intelligence · 🗄️ SQLite Database · 📈 Statistical Analytics")
+    st.caption("🤖 AI-Powered Development · 📊 Data-Driven Environmental Intelligence · 🗄️ SQLite Database · 📈 Statistical Analytics · BREATHE_WISE")

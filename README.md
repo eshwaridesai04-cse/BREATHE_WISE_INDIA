@@ -1,13 +1,14 @@
-# 🌬️ AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
+# 🫁 BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform
 
-**Intelligent Air Quality Monitoring, Statistical Analysis and Pollution Insights for a Smarter, Cleaner Future.**
+**Intelligent Air Quality Analytics. Statistical Insights. A Cleaner Tomorrow.**
 
 > *Developed with IBM Bob AI · Powered by Statistical Analysis*
+> *AI-Powered Environmental Intelligence for Understanding and Reducing Air Pollution.*
 
 A statistical data analytics dashboard for Indian city air quality, built with Streamlit and SQLite.
 All analysis is purely statistical — no machine learning.
 
-> **AI-assisted development | Statistical analytics | SQLite database | Interactive dashboard**
+> **AI-powered development | Statistical analytics | SQLite database | Interactive dashboard**
 
 ---
 
@@ -15,7 +16,7 @@ All analysis is purely statistical — no machine learning.
 
 India's urban air quality crisis requires accessible, data-driven tools to understand pollution patterns.
 Raw air quality datasets are large and hard to interpret without proper analytical tooling.
-AirVision India was developed with the assistance of **IBM Bob AI**. The platform processes uploaded
+BREATHE_WISE was developed with the assistance of **IBM Bob AI**. The platform processes uploaded
 air-quality datasets, maintains historical records using **SQLite** and generates meaningful
 environmental insights using **statistical analysis**.
 
@@ -56,23 +57,23 @@ environmental insights using **statistical analysis**.
 | Backend / Analytics | Python 3.10+, Pandas, NumPy |
 | Database | SQLite (Python built-in `sqlite3`) |
 | Visualisations | Plotly Express & Graph Objects |
-| Statistical Methods | Mean, Median, Std Dev, Pearson Correlation, IQR, Z-score thresholding |
+| Statistical Methods | Mean, Median, Std Dev, Pearson Correlation, Z-score thresholding |
+| Development Assistance | IBM Bob AI |
 
 ---
 
 ## Project Architecture
 
 ```
-AIR_VISION/
+BREATHE_WISE/
 │
 ├── app.py                      ← Streamlit entry point, CSV upload, session management
 │
 ├── data/
-│   └── AirVision.db            ← SQLite database (auto-created at runtime; not in git)
-│                                 city_day.csv is NOT included — supply it yourself (see below)
+│   └── AirVision.db            ← SQLite database (auto-created at runtime)
 │
 ├── utils/
-│   ├── database.py             ← Database layer: init, import, load, status (sqlite3 only here)
+│   ├── database.py             ← Database layer: init, import, load, status
 │   ├── data_loader.py          ← CSV loading, validation, preprocessing, session helpers
 │   ├── data_cleaning.py        ← Missing value reports, completeness, coverage analysis
 │   └── analytics.py            ← All analytics: city, seasonal, correlations, spikes, insights
@@ -85,8 +86,14 @@ AIR_VISION/
 │   ├── Insights_Reports.py     ← Page 5: Auto-insights & Downloads
 │   └── Data_Quality.py         ← Page 6: Data Quality Report
 │
+├── branding/                   ← Three alternative project identities
+│   ├── airvision_india/
+│   ├── aeroscope_india/
+│   └── breathewise_india/
+│
 ├── requirements.txt
 ├── README.md
+├── plan.md
 └── .gitignore
 ```
 
@@ -95,7 +102,7 @@ AIR_VISION/
 ## Database Workflow
 
 1. **On startup** — `init_db()` runs `CREATE TABLE IF NOT EXISTS`, ensuring the schema exists.
-2. **Auto-restore** — If the database already has records, `get_session_data()` loads them into session state automatically. No CSV upload needed after the first run.
+2. **Auto-restore** — If the database already has records, `get_session_data()` loads them into session state automatically.
 3. **On CSV upload** — Records are inserted via `INSERT OR IGNORE`. Existing `(City, Date)` pairs are skipped.
 4. **Persistence** — The SQLite file `data/AirVision.db` persists across all application restarts.
 5. **Transaction safety** — Inserts use explicit `BEGIN / COMMIT / ROLLBACK` to prevent partial writes.
@@ -151,18 +158,9 @@ streamlit run app.py
 3. The app validates, cleans, and imports the records into `data/AirVision.db`
 4. All 6 dashboard pages activate immediately
 
-You do **not** need to place the CSV in the `data/` folder — uploading through the UI is sufficient. If you do place it in `data/`, it will be excluded from git commits by `.gitignore`.
-
-### Subsequent runs
-
-The database persists automatically. You do not need to re-upload the CSV after the first import.
-Navigate directly to any page — data is restored automatically from `data/AirVision.db`.
-
 ---
 
 ## Dataset Requirements
-
-> **The dataset is not bundled with this project.** Obtain `city_day.csv` from the CPCB or Kaggle (see [Supplying the dataset](#supplying-the-dataset-required-on-first-use) above) and import it through the application's upload interface.
 
 Your CSV must contain these columns:
 
@@ -176,8 +174,6 @@ Your CSV must contain these columns:
 | `CO`, `SO2`, `O3` | Optional | Other gas pollutants |
 | `Benzene`, `Toluene`, `Xylene` | Optional | VOC measurements |
 | `AQI_Bucket` | Optional | Auto-derived if absent |
-
-The official CPCB `city_day.csv` dataset is fully supported.
 
 ---
 
@@ -198,18 +194,16 @@ The official CPCB `city_day.csv` dataset is fully supported.
 
 ## Known Limitations
 
-- 100% NULL pollutant columns (`NO`, `NOx`, `NH3`, `Benzene`, `Toluene`, `Xylene`) indicate the source CSV did not include those measurements — the schema supports them and they will fill on the next upload.
+- 100% NULL pollutant columns indicate the source CSV did not include those measurements.
 - The application does not perform real-time data collection or API-based retrieval.
 - Anomaly detection is per-city relative — a spike in a clean city may be flagged at an AQI that is normal for a polluted city.
 
 ---
 
----
-
 ## About
 
-AirVision India was developed with the assistance of **IBM Bob AI**. The platform processes uploaded air-quality datasets, maintains historical records using SQLite and generates meaningful environmental insights using statistical analysis.
+BREATHE_WISE was developed with the assistance of **IBM Bob AI**. The platform processes uploaded air-quality datasets, maintains historical records using SQLite and generates meaningful environmental insights using statistical analysis.
 
-**Platform identity:** AI-Assisted Development | Statistical Analytics | SQLite Database | Interactive Dashboard
+**Platform identity:** AI-Powered Development | Statistical Analytics | SQLite Database | Interactive Dashboard
 
-*AirVision India v1.2 — IBM SkillsBuild Data Analytics Workshop · Developed with IBM Bob AI*
+*BREATHE_WISE v1.0 — IBM SkillsBuild Data Analytics Workshop · Developed with IBM Bob AI*

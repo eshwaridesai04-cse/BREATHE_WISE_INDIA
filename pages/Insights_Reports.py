@@ -1,5 +1,5 @@
 """
-Insights & Reports — AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
+Insights & Reports — BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform
 Professional Pollution Intelligence Dashboard.
 Default view: four compact finding cards.
 Click any card to expand its full statistical analysis.
@@ -21,7 +21,7 @@ from utils.analytics import (
     generate_recommendations, _RECOMMENDATIONS,
 )
 
-st.set_page_config(page_title="Insights & Reports | AirVision India – AI-Assisted Smart Air Quality Intelligence Platform", layout="wide")
+st.set_page_config(page_title="Insights & Reports | BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform", layout="wide")
 
 # ── Page-level styles ──────────────────────────────────────────────────────────
 st.markdown("""
@@ -93,7 +93,7 @@ st.markdown("""
 
 # ── Load data ──────────────────────────────────────────────────────────────────
 st.markdown("# 💡 Insights & Reports")
-st.caption("Click any finding card below to explore its full statistical analysis. — AI-Assisted Insights powered by Data-Driven Environmental Intelligence.")
+st.caption("Click any finding card below to explore its full statistical analysis. — BREATHE_WISE AI-Powered Insights powered by Data-Driven Environmental Intelligence.")
 
 df = get_session_data()
 if df is None:
@@ -1034,21 +1034,21 @@ with dl4:
 # SECTION — About AirVision India
 # ══════════════════════════════════════════════════════════════════════════════
 st.markdown("---")
-with st.expander("ℹ️ About AirVision India", expanded=False):
+with st.expander("ℹ️ About BREATHE_WISE", expanded=False):
     st.markdown("""
-    **AirVision India – AI-Assisted Smart Air Quality Intelligence Platform**
+    **BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform**
 
-    AirVision India was developed with the assistance of **IBM Bob AI**. The platform processes uploaded
+    BREATHE_WISE was developed with the assistance of **IBM Bob AI**. The platform processes uploaded
     air-quality datasets, maintains historical records using **SQLite** and generates meaningful
     environmental insights using **statistical analysis**.
 
-    > *AirVision India – AI-Assisted Development | Statistical Analytics | SQLite Database | Interactive Dashboard*
+    > *BREATHE_WISE – AI-Powered Environmental Intelligence for Understanding and Reducing Air Pollution.*
 
     **Platform capabilities:**
-    - 🤖 **AI-Assisted Development** — Built with guidance from IBM Bob AI
+    - 🤖 **AI-Powered Development** — Built with guidance from IBM Bob AI
     - 🧠 **Intelligent Data Processing** — Automated validation, cleaning and import pipeline
     - 🔍 **Smart Pollution Intelligence** — Statistical spike detection (mean + σ thresholding)
-    - 💡 **AI-Assisted Insights** — Auto-generated findings from your dataset
+    - 💡 **AI-Powered Insights** — Auto-generated findings from your dataset
     - 📊 **Data-Driven Environmental Intelligence** — Pearson correlation, trend analysis, comparisons
     - 📅 **Intelligent Historical Data Analysis** — Multi-year AQI trends and seasonal patterns
 

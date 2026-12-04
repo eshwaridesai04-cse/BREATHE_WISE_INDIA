@@ -1,5 +1,5 @@
 """
-Seasonal Intelligence — AirVision India – AI-Assisted Smart Air Quality Intelligence Platform
+Seasonal Intelligence — BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform
 """
 import streamlit as st
 import pandas as pd
@@ -8,7 +8,7 @@ import plotly.graph_objects as go
 from utils.data_loader import get_session_data, available_pollutants
 from utils.analytics import seasonal_aqi, seasonal_pollutants, city_seasonal_aqi, monthly_overall_trend
 
-st.set_page_config(page_title="Seasonal Intelligence | AirVision India – AI-Assisted Smart Air Quality Intelligence Platform", layout="wide")
+st.set_page_config(page_title="Seasonal Intelligence | BREATHE_WISE – AI-Powered Air Quality Analysis and Pollution Intelligence Platform", layout="wide")
 
 st.markdown("""
 <style>
@@ -23,7 +23,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.markdown("# 🌿 Seasonal Intelligence")
-st.markdown("Analyse air quality patterns across India's four distinct seasons. — *Intelligent Historical Data Analysis*")
+st.markdown("Analyse air quality patterns across India's four distinct seasons. — *BREATHE_WISE Intelligent Historical Data Analysis*")
 
 df = get_session_data()
 if df is None:
